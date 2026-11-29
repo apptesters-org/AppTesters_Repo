@@ -12,6 +12,22 @@
     },
     "apps": [
         {
+            "name": "Moovit",
+            "type": 1,
+            "bundleID": "com.tranzmate.tranzmate1",
+            "bundleIdentifier": "com.tranzmate.tranzmate1",
+            "version": "5.206.0",
+            "versionDate": "2026-11-29",
+            "fullDate": "20261129205256",
+            "size": 152113359,
+            "down": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/29-11-2026/Moovit_5.206.0_Premium_%40thisismanpreets_apptesters.org.ipa",
+            "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/29-11-2026/Moovit_5.206.0_Premium_%40thisismanpreets_apptesters.org.ipa",
+            "developerName": "",
+            "localizedDescription": "Injected with Premium",
+            "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.tranzmate.tranzmate1.png",
+            "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.tranzmate.tranzmate1.png"
+        },
+        {
             "name": "Fonts",
             "type": 1,
             "bundleID": "fontskeyboard.fonts",
