@@ -12,6 +12,22 @@
     },
     "apps": [
         {
+            "name": "Picsart",
+            "type": 1,
+            "bundleID": "com.picsart.studio",
+            "bundleIdentifier": "com.picsart.studio",
+            "version": "31.2.2",
+            "versionDate": "2026-12-01",
+            "fullDate": "20261201204210",
+            "size": 131130737,
+            "down": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/01-12-2026/Picsart_31.2.2_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+            "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/01-12-2026/Picsart_31.2.2_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+            "developerName": "",
+            "localizedDescription": "Injected with Subscription Unlocked",
+            "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.picsart.studio.png",
+            "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.picsart.studio.png"
+        },
+        {
             "name": "NotePlan",
             "type": 1,
             "bundleID": "co.noteplan.NotePlan3",
