@@ -12,6 +12,22 @@
     },
     "apps": [
         {
+            "name": "Locket",
+            "type": 1,
+            "bundleID": "com.locket.Locket",
+            "bundleIdentifier": "com.locket.Locket",
+            "version": "2.76.0",
+            "versionDate": "2026-12-05",
+            "fullDate": "20261205011307",
+            "size": 100988684,
+            "down": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/05-12-2026/Locket_2.76.0_Gold_%40thisismanpreets_apptesters.org.ipa",
+            "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/05-12-2026/Locket_2.76.0_Gold_%40thisismanpreets_apptesters.org.ipa",
+            "developerName": "",
+            "localizedDescription": "Injected with Gold",
+            "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.locket.Locket.png",
+            "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.locket.Locket.png"
+        },
+        {
             "name": "GrowMe",
             "type": 1,
             "bundleID": "com.book.summaries.reading",
