@@ -12,6 +12,22 @@
     },
     "apps": [
         {
+            "name": "Piano",
+            "type": 1,
+            "bundleID": "com.mwm.piano-app",
+            "bundleIdentifier": "com.mwm.piano-app",
+            "version": "3.66.00",
+            "versionDate": "2026-12-04",
+            "fullDate": "20261204150952",
+            "size": 160742700,
+            "down": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/04-12-2026/Piano_3.66.00_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+            "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/04-12-2026/Piano_3.66.00_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+            "developerName": "",
+            "localizedDescription": "Injected with Subscription Unlocked",
+            "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.mwm.piano-app.png",
+            "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.mwm.piano-app.png"
+        },
+        {
             "name": "iLovePDF",
             "type": 1,
             "bundleID": "com.ilovepdf.www",
