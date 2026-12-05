@@ -12,6 +12,38 @@
     },
     "apps": [
         {
+            "name": "ShutEye",
+            "type": 1,
+            "bundleID": "health.sleep.sounds.tracker.alarm.calm",
+            "bundleIdentifier": "health.sleep.sounds.tracker.alarm.calm",
+            "version": "3.6.5",
+            "versionDate": "2026-12-05",
+            "fullDate": "20261205072245",
+            "size": 643086517,
+            "down": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/05-12-2026/ShutEye_3.6.5_Premium_%40thisismanpreets_apptesters.org.ipa",
+            "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/05-12-2026/ShutEye_3.6.5_Premium_%40thisismanpreets_apptesters.org.ipa",
+            "developerName": "",
+            "localizedDescription": "Injected with Premium",
+            "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/health.sleep.sounds.tracker.alarm.calm.png",
+            "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/health.sleep.sounds.tracker.alarm.calm.png"
+        },
+        {
+            "name": "Bearable",
+            "type": 1,
+            "bundleID": "co.codeleap.bearable",
+            "bundleIdentifier": "co.codeleap.bearable",
+            "version": "1.0.619",
+            "versionDate": "2026-12-05",
+            "fullDate": "20261205072242",
+            "size": 69859448,
+            "down": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/05-12-2026/Bearable_1.0.619_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+            "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/05-12-2026/Bearable_1.0.619_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+            "developerName": "",
+            "localizedDescription": "Injected with Subscription Unlocked",
+            "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/co.codeleap.bearable.png",
+            "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/co.codeleap.bearable.png"
+        },
+        {
             "name": "Sofa",
             "type": 1,
             "bundleID": "com.astrio.Sofa",
