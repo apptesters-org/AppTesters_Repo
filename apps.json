@@ -12,6 +12,22 @@
     },
     "apps": [
         {
+            "name": "BoxBox",
+            "type": 1,
+            "bundleID": "club.boxbox.widgets-ios",
+            "bundleIdentifier": "club.boxbox.widgets-ios",
+            "version": "5.5.8",
+            "versionDate": "2026-12-06",
+            "fullDate": "20261206190909",
+            "size": 123897273,
+            "down": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/06-12-2026/BoxBox_5.5.8_Premium_%40thisismanpreets_apptesters.org.ipa",
+            "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/06-12-2026/BoxBox_5.5.8_Premium_%40thisismanpreets_apptesters.org.ipa",
+            "developerName": "",
+            "localizedDescription": "Injected with Premium",
+            "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/club.boxbox.widgets-ios.png",
+            "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/club.boxbox.widgets-ios.png"
+        },
+        {
             "name": "Facetune",
             "type": 1,
             "bundleID": "com.lightricks.Facetune2",
