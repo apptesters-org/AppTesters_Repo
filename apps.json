@@ -12,6 +12,38 @@
     },
     "apps": [
         {
+            "name": "edjingMix",
+            "type": 1,
+            "bundleID": "com.edjing.edjingdjturntable",
+            "bundleIdentifier": "com.edjing.edjingdjturntable",
+            "version": "9.4.11",
+            "versionDate": "2026-12-07",
+            "fullDate": "20261207205626",
+            "size": 218520189,
+            "down": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/07-12-2026/edjingMix_9.4.11_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+            "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/07-12-2026/edjingMix_9.4.11_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+            "developerName": "",
+            "localizedDescription": "Injected with Subscription Unlocked",
+            "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.edjing.edjingdjturntable.png",
+            "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.edjing.edjingdjturntable.png"
+        },
+        {
+            "name": "Elevate",
+            "type": 2,
+            "bundleID": "com.elevateapp.elevate",
+            "bundleIdentifier": "com.elevateapp.elevate",
+            "version": "5.269.0",
+            "versionDate": "2026-12-07",
+            "fullDate": "20261207205558",
+            "size": 485653337,
+            "down": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/07-12-2026/Elevate_5.269.0_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+            "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/07-12-2026/Elevate_5.269.0_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+            "developerName": "",
+            "localizedDescription": "Injected with Subscription Unlocked",
+            "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.elevateapp.elevate.png",
+            "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.elevateapp.elevate.png"
+        },
+        {
             "name": "Widgetsmith",
             "type": 1,
             "bundleID": "com.crossforward.WidgetSmith",
