@@ -12,6 +12,22 @@
     },
     "apps": [
         {
+            "name": "Stndrd",
+            "type": 1,
+            "bundleID": "uni.cbum",
+            "bundleIdentifier": "uni.cbum",
+            "version": "4.1.68",
+            "versionDate": "2026-12-07",
+            "fullDate": "20261207133743",
+            "size": 100280081,
+            "down": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/07-12-2026/Stndrd_4.1.68_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+            "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/07-12-2026/Stndrd_4.1.68_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+            "developerName": "",
+            "localizedDescription": "Injected with Subscription Unlocked",
+            "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/uni.cbum.png",
+            "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/uni.cbum.png"
+        },
+        {
             "name": "ProFit",
             "type": 1,
             "bundleID": "com.maxty.gofitness",
