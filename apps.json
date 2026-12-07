@@ -12,6 +12,22 @@
     },
     "apps": [
         {
+            "name": "ScannerPro",
+            "type": 1,
+            "bundleID": "com.readdle.Scanner",
+            "bundleIdentifier": "com.readdle.Scanner",
+            "version": "9.1.0",
+            "versionDate": "2026-12-07",
+            "fullDate": "20261207190451",
+            "size": 161001686,
+            "down": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/07-12-2026/ScannerPro_9.1.0_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+            "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/07-12-2026/ScannerPro_9.1.0_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+            "developerName": "",
+            "localizedDescription": "Injected with Subscription Unlocked",
+            "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.readdle.Scanner.png",
+            "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.readdle.Scanner.png"
+        },
+        {
             "name": "Yazio",
             "type": 1,
             "bundleID": "com.yazio.ios.YAZIO",
