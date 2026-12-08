@@ -12,6 +12,38 @@
     },
     "apps": [
         {
+            "name": "Locket",
+            "type": 1,
+            "bundleID": "com.locket.Locket",
+            "bundleIdentifier": "com.locket.Locket",
+            "version": "2.76.1",
+            "versionDate": "2026-12-09",
+            "fullDate": "20261209032943",
+            "size": 101085290,
+            "down": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/09-12-2026/Locket_2.76.1_Gold_%40thisismanpreets_apptesters.org.ipa",
+            "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/09-12-2026/Locket_2.76.1_Gold_%40thisismanpreets_apptesters.org.ipa",
+            "developerName": "",
+            "localizedDescription": "Injected with Gold",
+            "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.locket.Locket.png",
+            "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.locket.Locket.png"
+        },
+        {
+            "name": "Athlytic",
+            "type": 1,
+            "bundleID": "myndarc.newFitnessApp",
+            "bundleIdentifier": "myndarc.newFitnessApp",
+            "version": "27.1.2",
+            "versionDate": "2026-12-09",
+            "fullDate": "20261209032940",
+            "size": 48431322,
+            "down": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/09-12-2026/Athlytic_27.1.2_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+            "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/09-12-2026/Athlytic_27.1.2_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+            "developerName": "",
+            "localizedDescription": "Injected with Subscription Unlocked",
+            "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/myndarc.newFitnessApp.png",
+            "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/myndarc.newFitnessApp.png"
+        },
+        {
             "name": "MyFitnessPal",
             "type": 1,
             "bundleID": "com.myfitnesspal.mfp",
