@@ -12,6 +12,38 @@
     },
     "apps": [
         {
+            "name": "PUSH",
+            "type": 1,
+            "bundleID": "com.ADPTVLTD.push",
+            "bundleIdentifier": "com.ADPTVLTD.push",
+            "version": "4.4.0",
+            "versionDate": "2026-12-10",
+            "fullDate": "20261210124546",
+            "size": 90400100,
+            "down": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/10-12-2026/PUSH_4.4.0_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+            "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/10-12-2026/PUSH_4.4.0_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+            "developerName": "",
+            "localizedDescription": "Injected with Subscription Unlocked",
+            "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.ADPTVLTD.push.png",
+            "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.ADPTVLTD.push.png"
+        },
+        {
+            "name": "B612",
+            "type": 1,
+            "bundleID": "com.linecorp.b612",
+            "bundleIdentifier": "com.linecorp.b612",
+            "version": "15.5.10",
+            "versionDate": "2026-12-10",
+            "fullDate": "20261210124538",
+            "size": 186348031,
+            "down": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/10-12-2026/B612_15.5.10_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+            "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/10-12-2026/B612_15.5.10_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+            "developerName": "",
+            "localizedDescription": "Injected with Subscription Unlocked",
+            "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.linecorp.b612.png",
+            "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.linecorp.b612.png"
+        },
+        {
             "name": "ThePiano",
             "type": 2,
             "bundleID": "com.impalastudios.pianofree",
