@@ -12,6 +12,22 @@
     },
     "apps": [
         {
+            "name": "CARROT",
+            "type": 1,
+            "bundleID": "com.grailr.CARROTweather",
+            "bundleIdentifier": "com.grailr.CARROTweather",
+            "version": "6.10.1",
+            "versionDate": "2026-12-13",
+            "fullDate": "20261213040941",
+            "size": 312670410,
+            "down": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/13-12-2026/CARROT_6.10.1_Premium_%40thisismanpreets_apptesters.org.ipa",
+            "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/13-12-2026/CARROT_6.10.1_Premium_%40thisismanpreets_apptesters.org.ipa",
+            "developerName": "",
+            "localizedDescription": "Injected with Premium",
+            "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.grailr.CARROTweather.png",
+            "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.grailr.CARROTweather.png"
+        },
+        {
             "name": "Slopes",
             "type": 1,
             "bundleID": "com.consumedbycode.slopes",
