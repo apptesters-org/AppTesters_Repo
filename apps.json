@@ -12,6 +12,22 @@
     },
     "apps": [
         {
+            "name": "Balance",
+            "type": 1,
+            "bundleID": "com.elevateapp.kamino.kamino",
+            "bundleIdentifier": "com.elevateapp.kamino.kamino",
+            "version": "1.217.0",
+            "versionDate": "2026-12-14",
+            "fullDate": "20261214235347",
+            "size": 137277078,
+            "down": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/14-12-2026/Balance_1.217.0_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+            "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/14-12-2026/Balance_1.217.0_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+            "developerName": "",
+            "localizedDescription": "Injected with Subscription Unlocked",
+            "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.elevateapp.kamino.kamino.png",
+            "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.elevateapp.kamino.kamino.png"
+        },
+        {
             "name": "SCRL",
             "type": 1,
             "bundleID": "com.dopedevelopment.Panels",
