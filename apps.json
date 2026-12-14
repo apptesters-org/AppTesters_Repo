@@ -12,6 +12,22 @@
     },
     "apps": [
         {
+            "name": "Mimo",
+            "type": 1,
+            "bundleID": "com.getmimo.mimo",
+            "bundleIdentifier": "com.getmimo.mimo",
+            "version": "12.40.0",
+            "versionDate": "2026-12-14",
+            "fullDate": "20261214151612",
+            "size": 162688667,
+            "down": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/14-12-2026/Mimo_12.40.0_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+            "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/14-12-2026/Mimo_12.40.0_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+            "developerName": "",
+            "localizedDescription": "Injected with Subscription Unlocked",
+            "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.getmimo.mimo.png",
+            "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.getmimo.mimo.png"
+        },
+        {
             "name": "Piano",
             "type": 1,
             "bundleID": "com.mwm.piano-app",
