@@ -12,6 +12,38 @@
     },
     "apps": [
         {
+            "name": "Stndrd",
+            "type": 1,
+            "bundleID": "uni.cbum",
+            "bundleIdentifier": "uni.cbum",
+            "version": "4.1.69",
+            "versionDate": "2026-12-14",
+            "fullDate": "20261214162131",
+            "size": 100503255,
+            "down": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/14-12-2026/Stndrd_4.1.69_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+            "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/14-12-2026/Stndrd_4.1.69_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+            "developerName": "",
+            "localizedDescription": "Injected with Subscription Unlocked",
+            "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/uni.cbum.png",
+            "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/uni.cbum.png"
+        },
+        {
+            "name": "AdGuard",
+            "type": 1,
+            "bundleID": "com.adguard.AdguardExtension",
+            "bundleIdentifier": "com.adguard.AdguardExtension",
+            "version": "4.5.27",
+            "versionDate": "2026-12-14",
+            "fullDate": "20261214162128",
+            "size": 49585348,
+            "down": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/14-12-2026/AdGuard_4.5.27_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+            "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/14-12-2026/AdGuard_4.5.27_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+            "developerName": "",
+            "localizedDescription": "Injected with Subscription Unlocked",
+            "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.adguard.AdguardExtension.png",
+            "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.adguard.AdguardExtension.png"
+        },
+        {
             "name": "Window",
             "type": 1,
             "bundleID": "tech.calstephens.Window",
