@@ -12,6 +12,22 @@
     },
     "apps": [
         {
+            "name": "PdfEdit",
+            "type": 1,
+            "bundleID": "com.apalonapps.pdfeditor",
+            "bundleIdentifier": "com.apalonapps.pdfeditor",
+            "version": "2.14.23",
+            "versionDate": "2026-12-14",
+            "fullDate": "20261214154757",
+            "size": 385403400,
+            "down": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/14-12-2026/PdfEdit_2.14.23_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+            "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/14-12-2026/PdfEdit_2.14.23_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+            "developerName": "",
+            "localizedDescription": "Injected with Subscription Unlocked",
+            "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.apalonapps.pdfeditor.png",
+            "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.apalonapps.pdfeditor.png"
+        },
+        {
             "name": "VideoMusic",
             "type": 1,
             "bundleID": "com.flyingnayeem.nmVideoMergerJune",
