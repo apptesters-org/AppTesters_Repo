@@ -12,6 +12,22 @@
     },
     "apps": [
         {
+            "name": "AIChatbot",
+            "type": 1,
+            "bundleID": "com.aichatbot.assistant",
+            "bundleIdentifier": "com.aichatbot.assistant",
+            "version": "2.32",
+            "versionDate": "2026-12-16",
+            "fullDate": "20261216083912",
+            "size": 94911209,
+            "down": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/16-12-2026/AIChatbot_2.32_Pro_%40thisismanpreets_apptesters.org.ipa",
+            "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/16-12-2026/AIChatbot_2.32_Pro_%40thisismanpreets_apptesters.org.ipa",
+            "developerName": "",
+            "localizedDescription": "Injected with Pro",
+            "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.aichatbot.assistant.png",
+            "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.aichatbot.assistant.png"
+        },
+        {
             "name": "EPIK",
             "type": 1,
             "bundleID": "com.snowcorp.epik",
