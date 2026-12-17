@@ -12,6 +12,38 @@
     },
     "apps": [
         {
+            "name": "Calm",
+            "type": 1,
+            "bundleID": "com.calm.calmapp",
+            "bundleIdentifier": "com.calm.calmapp",
+            "version": "7.8",
+            "versionDate": "2026-12-17",
+            "fullDate": "20261217165058",
+            "size": 127900154,
+            "down": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/17-12-2026/Calm_7.8_Premium_%40thisismanpreets_apptesters.org.ipa",
+            "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/17-12-2026/Calm_7.8_Premium_%40thisismanpreets_apptesters.org.ipa",
+            "developerName": "",
+            "localizedDescription": "Injected with Premium",
+            "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.calm.calmapp.png",
+            "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.calm.calmapp.png"
+        },
+        {
+            "name": "Bearable",
+            "type": 1,
+            "bundleID": "co.codeleap.bearable",
+            "bundleIdentifier": "co.codeleap.bearable",
+            "version": "1.0.621",
+            "versionDate": "2026-12-17",
+            "fullDate": "20261217165054",
+            "size": 70451964,
+            "down": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/17-12-2026/Bearable_1.0.621_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+            "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/17-12-2026/Bearable_1.0.621_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+            "developerName": "",
+            "localizedDescription": "Injected with Subscription Unlocked",
+            "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/co.codeleap.bearable.png",
+            "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/co.codeleap.bearable.png"
+        },
+        {
             "name": "Labbet",
             "type": 1,
             "bundleID": "app.labbet.labbet",
