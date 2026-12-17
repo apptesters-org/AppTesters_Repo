@@ -12,6 +12,22 @@
     },
     "apps": [
         {
+            "name": "B612",
+            "type": 1,
+            "bundleID": "com.linecorp.b612",
+            "bundleIdentifier": "com.linecorp.b612",
+            "version": "15.6.0",
+            "versionDate": "2026-12-17",
+            "fullDate": "20261217070155",
+            "size": 194838698,
+            "down": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/17-12-2026/B612_15.6.0_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+            "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/17-12-2026/B612_15.6.0_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+            "developerName": "",
+            "localizedDescription": "Injected with Subscription Unlocked",
+            "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.linecorp.b612.png",
+            "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.linecorp.b612.png"
+        },
+        {
             "name": "Captions",
             "type": 1,
             "bundleID": "boomer.Smart-Video",
