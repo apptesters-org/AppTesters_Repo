@@ -12,6 +12,22 @@
     },
     "apps": [
         {
+            "name": "Lightroom",
+            "type": 1,
+            "bundleID": "com.adobe.lrmobilephone",
+            "bundleIdentifier": "com.adobe.lrmobilephone",
+            "version": "12.1.2",
+            "versionDate": "2026-12-17",
+            "fullDate": "20261217053655",
+            "size": 228538185,
+            "down": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/17-12-2026/Lightroom_12.1.2_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+            "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/17-12-2026/Lightroom_12.1.2_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+            "developerName": "",
+            "localizedDescription": "Injected with Subscription Unlocked",
+            "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.adobe.lrmobilephone.png",
+            "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.adobe.lrmobilephone.png"
+        },
+        {
             "name": "Luminar",
             "type": 1,
             "bundleID": "com.skylum.luminaripad",
