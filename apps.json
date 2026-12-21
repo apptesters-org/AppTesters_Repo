@@ -12,6 +12,38 @@
     },
     "apps": [
         {
+            "name": "SCRL",
+            "type": 1,
+            "bundleID": "com.dopedevelopment.Panels",
+            "bundleIdentifier": "com.dopedevelopment.Panels",
+            "version": "9.70",
+            "versionDate": "2026-12-21",
+            "fullDate": "20261221175106",
+            "size": 116115463,
+            "down": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/21-12-2026/SCRL_9.70_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+            "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/21-12-2026/SCRL_9.70_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+            "developerName": "",
+            "localizedDescription": "Injected with Subscription Unlocked",
+            "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.dopedevelopment.Panels.png",
+            "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.dopedevelopment.Panels.png"
+        },
+        {
+            "name": "Endel",
+            "type": 1,
+            "bundleID": "com.endel.endel",
+            "bundleIdentifier": "com.endel.endel",
+            "version": "4.49.380",
+            "versionDate": "2026-12-21",
+            "fullDate": "20261221175058",
+            "size": 187324427,
+            "down": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/21-12-2026/Endel_4.49.380_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+            "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/21-12-2026/Endel_4.49.380_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+            "developerName": "",
+            "localizedDescription": "Injected with Subscription Unlocked",
+            "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.endel.endel.png",
+            "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.endel.endel.png"
+        },
+        {
             "name": "ScannerPro",
             "type": 1,
             "bundleID": "com.readdle.Scanner",
