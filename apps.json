@@ -12,6 +12,38 @@
     },
     "apps": [
         {
+            "name": "VideoEditor",
+            "type": 1,
+            "bundleID": "videoeditor.app",
+            "bundleIdentifier": "videoeditor.app",
+            "version": "3.22.2",
+            "versionDate": "2026-12-21",
+            "fullDate": "20261221145845",
+            "size": 150058783,
+            "down": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/21-12-2026/VideoEditor_3.22.2_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+            "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/21-12-2026/VideoEditor_3.22.2_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+            "developerName": "",
+            "localizedDescription": "Injected with Subscription Unlocked",
+            "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/videoeditor.app.png",
+            "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/videoeditor.app.png"
+        },
+        {
+            "name": "GOWOD",
+            "type": 1,
+            "bundleID": "eu.gowod",
+            "bundleIdentifier": "eu.gowod",
+            "version": "5.13.2",
+            "versionDate": "2026-12-21",
+            "fullDate": "20261221145839",
+            "size": 70638805,
+            "down": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/21-12-2026/GOWOD_5.13.2_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+            "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/21-12-2026/GOWOD_5.13.2_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+            "developerName": "",
+            "localizedDescription": "Injected with Subscription Unlocked",
+            "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/eu.gowod.png",
+            "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/eu.gowod.png"
+        },
+        {
             "name": "Ketoapp",
             "type": 1,
             "bundleID": "com.lappir.keto",
