@@ -12,6 +12,22 @@
     },
     "apps": [
         {
+            "name": "NightSky",
+            "type": 1,
+            "bundleID": "com.icandiapps.nightsky",
+            "bundleIdentifier": "com.icandiapps.nightsky",
+            "version": "27.4",
+            "versionDate": "2026-12-21",
+            "fullDate": "20261221093941",
+            "size": 310529700,
+            "down": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/21-12-2026/NightSky_27.4_Plus_%40thisismanpreets_apptesters.org.ipa",
+            "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/21-12-2026/NightSky_27.4_Plus_%40thisismanpreets_apptesters.org.ipa",
+            "developerName": "",
+            "localizedDescription": "Injected with Plus",
+            "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.icandiapps.nightsky.png",
+            "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.icandiapps.nightsky.png"
+        },
+        {
             "name": "",
             "type": 1,
             "bundleID": "com.intsig.CamScannerLite",
