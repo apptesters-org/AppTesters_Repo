@@ -12,6 +12,38 @@
     },
     "apps": [
         {
+            "name": "Ketoapp",
+            "type": 1,
+            "bundleID": "com.lappir.keto",
+            "bundleIdentifier": "com.lappir.keto",
+            "version": "10.2",
+            "versionDate": "2026-12-21",
+            "fullDate": "20261221143630",
+            "size": 82749494,
+            "down": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/21-12-2026/Ketoapp_10.2_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+            "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/21-12-2026/Ketoapp_10.2_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+            "developerName": "",
+            "localizedDescription": "Injected with Subscription Unlocked",
+            "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.lappir.keto.png",
+            "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.lappir.keto.png"
+        },
+        {
+            "name": "FlightTracker",
+            "type": 1,
+            "bundleID": "com.iaftt.flightplusfree",
+            "bundleIdentifier": "com.iaftt.flightplusfree",
+            "version": "8.9.0",
+            "versionDate": "2026-12-21",
+            "fullDate": "20261221143622",
+            "size": 120856453,
+            "down": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/21-12-2026/FlightTracker_8.9.0_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+            "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/21-12-2026/FlightTracker_8.9.0_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+            "developerName": "",
+            "localizedDescription": "Injected with Subscription Unlocked",
+            "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.iaftt.flightplusfree.png",
+            "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.iaftt.flightplusfree.png"
+        },
+        {
             "name": "iLovePDF",
             "type": 1,
             "bundleID": "com.ilovepdf.www",
