@@ -12,6 +12,22 @@
     },
     "apps": [
         {
+            "name": "Buddy",
+            "type": 1,
+            "bundleID": "com.iPwners.Plonkan",
+            "bundleIdentifier": "com.iPwners.Plonkan",
+            "version": "13.57",
+            "versionDate": "2026-12-21",
+            "fullDate": "20261221152004",
+            "size": 109127052,
+            "down": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/21-12-2026/Buddy_13.57_Premium_%40thisismanpreets_apptesters.org.ipa",
+            "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/21-12-2026/Buddy_13.57_Premium_%40thisismanpreets_apptesters.org.ipa",
+            "developerName": "",
+            "localizedDescription": "Injected with Premium",
+            "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.iPwners.Plonkan.png",
+            "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.iPwners.Plonkan.png"
+        },
+        {
             "name": "VideoEditor",
             "type": 1,
             "bundleID": "videoeditor.app",
