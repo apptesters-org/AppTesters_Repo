@@ -12,6 +12,22 @@
     },
     "apps": [
         {
+            "name": "Enki",
+            "type": 1,
+            "bundleID": "PHCXZHD53T.com.enki.insights",
+            "bundleIdentifier": "PHCXZHD53T.com.enki.insights",
+            "version": "2.40.20",
+            "versionDate": "2026-12-23",
+            "fullDate": "20261223015034",
+            "size": 23307820,
+            "down": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/23-12-2026/Enki_2.40.20_Premium_%40thisismanpreets_apptesters.org.ipa",
+            "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/23-12-2026/Enki_2.40.20_Premium_%40thisismanpreets_apptesters.org.ipa",
+            "developerName": "",
+            "localizedDescription": "Injected with Premium",
+            "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/PHCXZHD53T.com.enki.insights.png",
+            "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/PHCXZHD53T.com.enki.insights.png"
+        },
+        {
             "name": "VSCO",
             "type": 1,
             "bundleID": "co.visualsupply.cam",
