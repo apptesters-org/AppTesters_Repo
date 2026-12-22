@@ -12,6 +12,22 @@
     },
     "apps": [
         {
+            "name": "Cleanup",
+            "type": 1,
+            "bundleID": "com.codeway.cleanerplus",
+            "bundleIdentifier": "com.codeway.cleanerplus",
+            "version": "6.31.0",
+            "versionDate": "2026-12-22",
+            "fullDate": "20261222183405",
+            "size": 77121648,
+            "down": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/22-12-2026/Cleanup_6.31.0_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+            "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/22-12-2026/Cleanup_6.31.0_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+            "developerName": "",
+            "localizedDescription": "Injected with Subscription Unlocked",
+            "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.codeway.cleanerplus.png",
+            "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.codeway.cleanerplus.png"
+        },
+        {
             "name": "FitnessAI",
             "type": 1,
             "bundleID": "com.jakemor.firness-ai",
