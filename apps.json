@@ -12,6 +12,22 @@
     },
     "apps": [
         {
+            "name": "Mimo",
+            "type": 1,
+            "bundleID": "com.getmimo.mimo",
+            "bundleIdentifier": "com.getmimo.mimo",
+            "version": "12.41.0",
+            "versionDate": "2026-12-22",
+            "fullDate": "20261222141534",
+            "size": 162282179,
+            "down": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/22-12-2026/Mimo_12.41.0_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+            "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/22-12-2026/Mimo_12.41.0_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+            "developerName": "",
+            "localizedDescription": "Injected with Subscription Unlocked",
+            "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.getmimo.mimo.png",
+            "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.getmimo.mimo.png"
+        },
+        {
             "name": "Detail",
             "type": 1,
             "bundleID": "co.detail.duo",
