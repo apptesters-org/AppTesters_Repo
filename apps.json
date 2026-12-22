@@ -12,6 +12,22 @@
     },
     "apps": [
         {
+            "name": "Yazio",
+            "type": 1,
+            "bundleID": "com.yazio.ios.YAZIO",
+            "bundleIdentifier": "com.yazio.ios.YAZIO",
+            "version": "26.50.4",
+            "versionDate": "2026-12-22",
+            "fullDate": "20261222173515",
+            "size": 237801569,
+            "down": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/22-12-2026/Yazio_26.50.4_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+            "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/22-12-2026/Yazio_26.50.4_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+            "developerName": "",
+            "localizedDescription": "Injected with Subscription Unlocked",
+            "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.yazio.ios.YAZIO.png",
+            "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.yazio.ios.YAZIO.png"
+        },
+        {
             "name": "PeakVisor",
             "type": 1,
             "bundleID": "ru.routes.peakvisor",
