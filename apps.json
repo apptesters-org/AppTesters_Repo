@@ -12,6 +12,38 @@
     },
     "apps": [
         {
+            "name": "LINECamera",
+            "type": 1,
+            "bundleID": "jp.naver.linecamera",
+            "bundleIdentifier": "jp.naver.linecamera",
+            "version": "18.7.6",
+            "versionDate": "2026-12-23",
+            "fullDate": "20261223135633",
+            "size": 206031306,
+            "down": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/23-12-2026/LINECamera_18.7.6_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+            "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/23-12-2026/LINECamera_18.7.6_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+            "developerName": "",
+            "localizedDescription": "Injected with Subscription Unlocked",
+            "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/jp.naver.linecamera.png",
+            "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/jp.naver.linecamera.png"
+        },
+        {
+            "name": "FitnessOnline",
+            "type": 1,
+            "bundleID": "com.aiti.FitnessOnline",
+            "bundleIdentifier": "com.aiti.FitnessOnline",
+            "version": "1.35.0",
+            "versionDate": "2026-12-23",
+            "fullDate": "20261223135626",
+            "size": 130119635,
+            "down": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/23-12-2026/FitnessOnline_1.35.0_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+            "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/23-12-2026/FitnessOnline_1.35.0_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+            "developerName": "",
+            "localizedDescription": "Injected with Subscription Unlocked",
+            "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.aiti.FitnessOnline.png",
+            "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.aiti.FitnessOnline.png"
+        },
+        {
             "name": "StressWatch",
             "type": 1,
             "bundleID": "com.ideation.Stress",
