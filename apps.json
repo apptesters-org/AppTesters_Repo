@@ -12,6 +12,22 @@
     },
     "apps": [
         {
+            "name": "Slopes",
+            "type": 1,
+            "bundleID": "com.consumedbycode.slopes",
+            "bundleIdentifier": "com.consumedbycode.slopes",
+            "version": "2026.26",
+            "versionDate": "2026-12-24",
+            "fullDate": "20261224182805",
+            "size": 102872950,
+            "down": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/24-12-2026/Slopes_2026.26_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+            "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/24-12-2026/Slopes_2026.26_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+            "developerName": "",
+            "localizedDescription": "Injected with Subscription Unlocked",
+            "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.consumedbycode.slopes.png",
+            "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.consumedbycode.slopes.png"
+        },
+        {
             "name": "Drafts",
             "type": 1,
             "bundleID": "com.agiletortoise.Drafts5",
