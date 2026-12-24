@@ -12,6 +12,22 @@
     },
     "apps": [
         {
+            "name": "DiamondFinder",
+            "type": 1,
+            "bundleID": "com.mcdiamondfinder.app",
+            "bundleIdentifier": "com.mcdiamondfinder.app",
+            "version": "10.0.0",
+            "versionDate": "2026-12-24",
+            "fullDate": "20261224172337",
+            "size": 39539531,
+            "down": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/24-12-2026/DiamondFinder_10.0.0_Pro_%40thisismanpreets_apptesters.org.ipa",
+            "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/24-12-2026/DiamondFinder_10.0.0_Pro_%40thisismanpreets_apptesters.org.ipa",
+            "developerName": "",
+            "localizedDescription": "Injected with Pro",
+            "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.mcdiamondfinder.app.png",
+            "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.mcdiamondfinder.app.png"
+        },
+        {
             "name": "duet",
             "type": 1,
             "bundleID": "com.kairos.duet",
