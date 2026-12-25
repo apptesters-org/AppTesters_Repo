@@ -12,6 +12,22 @@
     },
     "apps": [
         {
+            "name": "Uplens",
+            "type": 1,
+            "bundleID": "app.uplens",
+            "bundleIdentifier": "app.uplens",
+            "version": "4.5.2",
+            "versionDate": "2026-12-25",
+            "fullDate": "20261225215948",
+            "size": 179615533,
+            "down": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/25-12-2026/Uplens_4.5.2_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+            "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/25-12-2026/Uplens_4.5.2_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+            "developerName": "",
+            "localizedDescription": "Injected with Subscription Unlocked",
+            "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/app.uplens.png",
+            "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/app.uplens.png"
+        },
+        {
             "name": "Wallcraft",
             "type": 1,
             "bundleID": "com.wallpaperscraft.wallpapers",
