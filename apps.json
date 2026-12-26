@@ -12,6 +12,22 @@
     },
     "apps": [
         {
+            "name": "Crsel",
+            "type": 1,
+            "bundleID": "com.frameoneapps.Crsel",
+            "bundleIdentifier": "com.frameoneapps.Crsel",
+            "version": "1.7.7",
+            "versionDate": "2026-12-26",
+            "fullDate": "20261226124146",
+            "size": 132250481,
+            "down": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/26-12-2026/Crsel_1.7.7_Pro_%40thisismanpreets_apptesters.org.ipa",
+            "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/26-12-2026/Crsel_1.7.7_Pro_%40thisismanpreets_apptesters.org.ipa",
+            "developerName": "",
+            "localizedDescription": "Injected with Pro",
+            "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.frameoneapps.Crsel.png",
+            "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.frameoneapps.Crsel.png"
+        },
+        {
             "name": "ShutEye",
             "type": 1,
             "bundleID": "health.sleep.sounds.tracker.alarm.calm",
