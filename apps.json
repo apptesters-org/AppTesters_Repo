@@ -12,6 +12,22 @@
     },
     "apps": [
         {
+            "name": "Habits",
+            "type": 1,
+            "bundleID": "com.dreamer.Habits",
+            "bundleIdentifier": "com.dreamer.Habits",
+            "version": "3.40",
+            "versionDate": "2026-12-29",
+            "fullDate": "20261229013456",
+            "size": 252767392,
+            "down": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/29-12-2026/Habits_3.40_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+            "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/29-12-2026/Habits_3.40_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+            "developerName": "",
+            "localizedDescription": "Injected with Subscription Unlocked",
+            "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.dreamer.Habits.png",
+            "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.dreamer.Habits.png"
+        },
+        {
             "name": "FindAir",
             "type": 1,
             "bundleID": "co.airapps.finderbot",
