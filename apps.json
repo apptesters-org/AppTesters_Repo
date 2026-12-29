@@ -12,6 +12,22 @@
     },
     "apps": [
         {
+            "name": "NoFusion",
+            "type": 1,
+            "bundleID": "com.grey.swiftcamera",
+            "bundleIdentifier": "com.grey.swiftcamera",
+            "version": "2.5.64",
+            "versionDate": "2026-12-29",
+            "fullDate": "20261229201513",
+            "size": 119668189,
+            "down": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/29-12-2026/NoFusion_2.5.64_Pro_%40thisismanpreets_apptesters.org.ipa",
+            "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/29-12-2026/NoFusion_2.5.64_Pro_%40thisismanpreets_apptesters.org.ipa",
+            "developerName": "",
+            "localizedDescription": "Injected with Pro",
+            "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.grey.swiftcamera.png",
+            "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.grey.swiftcamera.png"
+        },
+        {
             "name": "ThePiano",
             "type": 2,
             "bundleID": "com.impalastudios.pianofree",
