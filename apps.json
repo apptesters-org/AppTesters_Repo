@@ -12,6 +12,22 @@
     },
     "apps": [
         {
+            "name": "HeavyBagPro",
+            "type": 1,
+            "bundleID": "com.opentechiz.heavybagpro",
+            "bundleIdentifier": "com.opentechiz.heavybagpro",
+            "version": "2.6.9",
+            "versionDate": "2027-01-01",
+            "fullDate": "20270101050003",
+            "size": 30006407,
+            "down": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/01-01-2027/HeavyBagPro_2.6.9_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+            "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/01-01-2027/HeavyBagPro_2.6.9_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+            "developerName": "",
+            "localizedDescription": "Injected with Subscription Unlocked",
+            "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.opentechiz.heavybagpro.png",
+            "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.opentechiz.heavybagpro.png"
+        },
+        {
             "name": "Photoleap",
             "type": 1,
             "bundleID": "com.lightricks.Enlight-Editor",
