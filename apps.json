@@ -12,6 +12,22 @@
     },
     "apps": [
         {
+            "name": "JSCodePad",
+            "type": 1,
+            "bundleID": "com.markodevcic.js-code-pad",
+            "bundleIdentifier": "com.markodevcic.js-code-pad",
+            "version": "1.12.1",
+            "versionDate": "2026-12-31",
+            "fullDate": "20261231104132",
+            "size": 64744097,
+            "down": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/31-12-2026/JSCodePad_1.12.1_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+            "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/31-12-2026/JSCodePad_1.12.1_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+            "developerName": "",
+            "localizedDescription": "Injected with Subscription Unlocked",
+            "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.markodevcic.js-code-pad.png",
+            "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.markodevcic.js-code-pad.png"
+        },
+        {
             "name": "DtdSounds",
             "type": 1,
             "bundleID": "com.dtd.aroundu",
