@@ -12,6 +12,22 @@
     },
     "apps": [
         {
+            "name": "MDClock",
+            "type": 1,
+            "bundleID": "tech.miidii.MDClock",
+            "bundleIdentifier": "tech.miidii.MDClock",
+            "version": "2.80",
+            "versionDate": "2027-01-01",
+            "fullDate": "20270101061212",
+            "size": 297645854,
+            "down": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/01-01-2027/MDClock_2.80_Pro_%40thisismanpreets_apptesters.org.ipa",
+            "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/01-01-2027/MDClock_2.80_Pro_%40thisismanpreets_apptesters.org.ipa",
+            "developerName": "",
+            "localizedDescription": "Injected with Pro",
+            "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/tech.miidii.MDClock.png",
+            "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/tech.miidii.MDClock.png"
+        },
+        {
             "name": "HeavyBagPro",
             "type": 1,
             "bundleID": "com.opentechiz.heavybagpro",
