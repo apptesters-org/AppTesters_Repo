@@ -12,6 +12,22 @@
     },
     "apps": [
         {
+            "name": "DtdSounds",
+            "type": 1,
+            "bundleID": "com.dtd.aroundu",
+            "bundleIdentifier": "com.dtd.aroundu",
+            "version": "2.7.2",
+            "versionDate": "2027-01-02",
+            "fullDate": "20270102090333",
+            "size": 158883549,
+            "down": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/02-01-2027/DtdSounds_2.7.2_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+            "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/02-01-2027/DtdSounds_2.7.2_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+            "developerName": "",
+            "localizedDescription": "Injected with Subscription Unlocked",
+            "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.dtd.aroundu.png",
+            "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.dtd.aroundu.png"
+        },
+        {
             "name": "SwiftyCompiler",
             "type": 1,
             "bundleID": "com.hassantaleb.SwiftCompiler",
