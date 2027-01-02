@@ -103,6 +103,13 @@ if __name__ == "__main__":
                     "iconURL": "https://apptesters.org/apptesters-512x512.png"
                 })
 
+    iosgods_file = "iosgods_apps.json"
+    if os.path.isfile(iosgods_file):
+        with open(iosgods_file) as f:
+            iosgods_apps = json.load(f)
+        data["apps"].extend(iosgods_apps)
+        print(f"[*] Merged {len(iosgods_apps)} IOSGods apps")
+
     data["apps"].sort(key=lambda x: x["fullDate"], reverse=True)
     df.to_csv("bundleId.csv", index=False)
 
